@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To Do APP</title>
+
+    <!-- Embed font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Embed icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <h2>To-Do List
+                <img src="https://cdn-icons-png.freepik.com/512/3696/3696901.png" alt="">
+            </h2>
+
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Add your task...">
+                <button type="button" id="add-btn">Add</button>
+            </div>
+
+            <ul id="list-container">
+                <!-- <li class="checked">Task 1</li>
+                <li>Task 2</li>
+                <li>Task 3</li> -->
+            </ul>
+        </div>
+    </div>
+
+
+    <!-- Modal edit -->
+    <div class="edit-container">
+        <div class="edit-content">
+            <h2>Edit task</h2>
+
+            <div class="row">
+                <input type="text" id="input-edit-box" placeholder="Update your task...">
+                <button type="button" id="update-btn">Update</button>
+            </div>
+
+            <button type="button" class="edit-content__btn-close" onclick="closeEditTask()">Close</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> <!-- Embed sweet alert library -->
+    <script src="./app.js"></script>
+</body>
+
+</html>

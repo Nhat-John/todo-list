@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    bottom: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: "Poppins", sans-serif;
+}
+
+button {
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+/*************** Main CSS **************/
+.container {
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153677, #4e085f);
+    padding: 10px;
+}
+
+.todo-app {
+    width: 100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+
+.todo-app h2 {
+    color: #002765;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.todo-app h2 img {
+    width: 30px;
+    margin-left: 10px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.row input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 1.4rem;
+}
+
+.row button {
+    outline: none;
+    border: none;
+    padding: 16px 50px;
+    background: #ff5945;
+    color: #fff;
+    font-size: 1.6rem;
+    cursor: pointer;
+    border-radius: 40px;
+}
+
+ul {
+    padding: 0;
+}
+
+ul li {
+    position: relative;
+    list-style: none;
+    font-size: 1.7rem;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    top: 12px;
+    left: 8px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: url('https://icons.veryicon.com/png/o/miscellaneous/questionnaire-icon/unchecked-10.png') center / cover;
+}
+
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before {
+    background: url('https://cdn1.iconfinder.com/data/icons/social-messaging-ui-color-round-1/254000/57-512.png') center / cover;
+}
+
+ul li span,
+ul li button {
+    position: absolute;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+ul li span {
+    font-size: 1.4rem;
+    right: 50px;
+}
+
+ul li button {
+    right: 0;
+    font-size: 2.2rem;
+    background: transparent;
+}
+
+ul li button:hover,
+ul li span:hover {
+    background: #edeef0;
+}
+
+/*************** Edit modal CSS **************/
+.edit-container {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.edit-content {
+    padding: 40px 30px;
+    width: 800px;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.edit-content__btn-close {
+    float: right;
+    font-size: 1.6rem;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background: red;
+    color: #fff;
+}
+
+.edit-container.show-modal {
+    display: flex;
+}
+
+
+/*************** Sweet alert CSS **************/
+
+.swal2-popup.swal2-modal.swal2-show {
+    width: 600px !important;
+}
+
+.swal2-icon {
+    font-size: 20px;
+}
+
+.swal2-title {
+    font-size: 2.2rem !important;
+}
+
+.swal2-confirm.swal2-styled,
+.swal2-cancel.swal2-styled {
+    width: 100px !important;
+    font-size: 1.8rem;
+}
+
+.swal2-confirm.swal2-styled {
+    width: 150px !important;
+}
